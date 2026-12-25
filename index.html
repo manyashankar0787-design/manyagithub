@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,31 +7,46 @@
 
 <style>
 * {
+    box-sizing: border-box;
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
 }
 
 body {
     font-family: Arial, sans-serif;
-    background: #f4f1eb;
-    color: #29251f;
+    background: #f7f3eb;
+    color: #30271f;
 }
 
 header {
-    background: #49301f;
+    background: #542b20;
     color: white;
     text-align: center;
     padding: 28px 15px;
 }
 
-header h1 {
-    font-size: 30px;
-    margin-bottom: 8px;
+header p {
+    margin-top: 9px;
+    color: #f4dfbd;
 }
 
-header p {
-    color: #eadbc7;
+nav {
+    background: #75432e;
+    padding: 14px;
+    text-align: center;
+}
+
+nav button {
+    background: transparent;
+    border: none;
+    color: white;
+    margin: 5px 12px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+nav button:hover {
+    color: #ffd58b;
 }
 
 .search-area {
@@ -41,158 +55,150 @@ header p {
 }
 
 .search-area input {
-    width: min(600px, 75%);
+    width: min(480px, 85%);
     padding: 14px;
-    border: 1px solid #b9a58e;
-    border-radius: 7px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
     font-size: 16px;
 }
 
-.search-area button {
-    padding: 14px 22px;
-    background: #70482d;
+.action {
+    padding: 13px 20px;
+    background: #8a4c2d;
     color: white;
     border: none;
-    border-radius: 7px;
+    border-radius: 6px;
     cursor: pointer;
-    margin-left: 5px;
+    margin: 5px;
 }
 
-.search-area button:hover {
-    background: #4b2d1a;
-}
-
-#message {
-    text-align: center;
-    color: #70482d;
-    margin: 10px;
+.action:hover {
+    background: #542b20;
 }
 
 .container {
-    width: min(1100px, 94%);
+    width: min(1200px, 94%);
     margin: auto;
 }
 
-.place {
-    background: white;
-    padding: 22px;
-    margin: 25px 0;
-    border-radius: 12px;
-    box-shadow: 0 3px 12px #00000012;
+section {
+    margin: 30px 0;
 }
 
-.place h2 {
-    color: #633d24;
-    margin-bottom: 15px;
+h2 {
+    color: #653623;
+    margin-bottom: 16px;
 }
 
-.hero-image {
+h3 {
+    color: #653623;
+    margin-bottom: 9px;
+}
+
+.main-photo {
     width: 100%;
-    height: 450px;
-    object-fit: contain;
-    background: #eee9e1;
-    border-radius: 8px;
-    margin-bottom: 20px;
+    height: 410px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
 }
 
 .description {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
     line-height: 1.8;
-    font-size: 16px;
-    margin: 12px 0;
+    margin-top: 18px;
 }
 
-.info-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-    gap: 14px;
-    margin: 20px 0;
-}
-
-.info-box {
-    background: #f5eee5;
-    padding: 16px;
-    border-radius: 8px;
-    line-height: 1.6;
-}
-
-.info-box h4 {
-    color: #70482d;
-    margin-bottom: 6px;
-}
-
-.section-title {
-    color: #633d24;
-    border-bottom: 2px solid #d8c3a9;
-    padding-bottom: 9px;
-    margin: 28px 0 17px;
-}
-
-.facts {
+.description ul {
     padding-left: 22px;
-    line-height: 1.9;
-    margin: 12px 0;
 }
 
-.attraction-grid {
+.cards {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 18px;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
 }
 
-.attraction {
-    border: 1px solid #e4d8ca;
-    border-radius: 9px;
+.card {
+    background: white;
+    border-radius: 11px;
     overflow: hidden;
-    background: #fff;
+    box-shadow: 0 3px 12px #00000012;
 }
 
-.attraction img {
+.card img {
+    display: block;
     width: 100%;
-    height: 230px;
-    object-fit: contain;
-    background: #eee9e1;
+    height: 205px;
+    object-fit: cover;
+    background: #e8dfd2;
 }
 
-.attraction-content {
-    padding: 15px;
-    line-height: 1.6;
+.card-content {
+    padding: 17px;
+    line-height: 1.65;
 }
 
-.attraction-content h4 {
-    color: #70482d;
-    margin-bottom: 8px;
+.card-content p {
+    margin-top: 7px;
 }
 
-.loading {
-    text-align: center;
-    padding: 15px;
-    color: #70482d;
+.photo-credit {
+    padding: 8px 17px 12px;
+    font-size: 12px;
+}
+
+.photo-credit a {
+    color: #79533c;
+}
+
+.welcome {
+    background: white;
+    padding: 28px;
+    border-radius: 10px;
+    line-height: 1.8;
+}
+
+#adminPanel {
+    display: none;
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    margin: 25px auto;
+}
+
+#adminPanel input,
+#adminPanel textarea,
+#adminPanel select {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+}
+
+#adminPanel textarea {
+    min-height: 85px;
 }
 
 footer {
-    background: #49301f;
+    margin-top: 40px;
+    background: #542b20;
     color: white;
+    padding: 25px;
     text-align: center;
-    padding: 20px;
-    margin-top: 35px;
 }
 
 @media(max-width: 600px) {
-    header h1 {
-        font-size: 23px;
+    .main-photo {
+        height: 250px;
     }
 
-    .hero-image {
-        height: 260px;
-    }
-
-    .search-area input {
-        width: 100%;
-        margin-bottom: 10px;
-    }
-
-    .search-area button {
-        margin: 0;
+    nav button {
+        margin: 7px;
     }
 }
 </style>
@@ -202,784 +208,967 @@ footer {
 
 <header>
     <h1>Karnataka Heritage Explorer</h1>
-    <p>Discover the History, Architecture and Beauty of Karnataka</p>
+    <p>Discover, Document and Preserve Our Cultural Heritage</p>
 </header>
 
+<nav>
+    <button onclick="goHome()">Home</button>
+    <button onclick="showPlace('mysore')">Mysore Palace</button>
+    <button onclick="showPlace('hampi')">Hampi</button>
+    <button onclick="toggleAdmin()">Admin Dashboard</button>
+</nav>
+
 <div class="search-area">
+    <h2>Explore Historical Places</h2>
+    <p>Search for a heritage destination in Karnataka.</p>
+    <br>
+
     <input
-        type="text"
         id="searchInput"
+        type="text"
         placeholder="Search Mysore Palace or Hampi..."
-    >
-    <button type="button" id="searchButton">Search</button>
+        onkeydown="if(event.key === 'Enter') searchPlace()">
+
+    <button class="action" onclick="searchPlace()">Search</button>
 </div>
 
-<p id="message">Search for Mysore Palace or Hampi to explore.</p>
+<div class="container">
 
-<div class="container" id="results"></div>
+    <div id="result">
+        <div class="welcome">
+            <h2>Welcome to Karnataka Heritage Explorer</h2>
+            <p>
+                Explore historical monuments, cultural events,
+                traditions, art and heritage of Karnataka.
+                Search for Mysore Palace or Hampi to discover more.
+            </p>
+        </div>
+    </div>
+
+    <div id="adminPanel">
+        <h2>Admin Dashboard</h2>
+        <p>Add additional cultural events to the website.</p>
+
+        <label>Event Name</label>
+        <input id="eventName" placeholder="Enter event name">
+
+        <label>Place</label>
+        <select id="eventPlace">
+            <option value="mysore">Mysore Palace</option>
+            <option value="hampi">Hampi</option>
+        </select>
+
+        <label>Event Description</label>
+        <textarea id="eventDescription"
+            placeholder="Enter event description"></textarea>
+
+        <label>Photograph URL (optional)</label>
+        <input id="eventImage" placeholder="Enter image URL">
+
+        <button class="action" onclick="addEvent()">Add Event</button>
+
+        <h3>Additional Events</h3>
+        <div id="adminEvents"></div>
+    </div>
+
+</div>
 
 <footer>
-    <p>Karnataka Heritage Explorer | Explore Our Heritage</p>
+    <p>Karnataka Heritage Explorer | Preserving Our Heritage</p>
 </footer>
 
 <script>
 
-const places = [
+/* =====================================
+   IMAGE URLS
+   Wikimedia Commons photographs
+===================================== */
 
-{
+const photo = (filename) =>
+    "https://commons.wikimedia.org/wiki/Special:FilePath/" +
+    encodeURIComponent(filename) + "?width=1200";
+
+
+/* =====================================
+   HERITAGE PLACE INFORMATION
+===================================== */
+
+const places = {
+
+mysore: {
+
     name: "Mysore Palace",
-    aliases: ["mysore palace", "mysuru palace", "amba vilas palace"],
 
-    mainSearch: [
-        "Mysore Palace exterior",
-        "Mysore Palace front view",
-        "Mysore Palace full building",
-        "Mysore Palace Mysuru outside",
-        "Mysore Palace illuminated exterior"
-    ],
+    /* CHANGED MAIN PHOTO: FRONT VIEW */
+    mainImage: photo("Mysore palace front view 001.jpg"),
 
-    history: `
-    Mysore Palace, also known as Amba Vilas Palace, is one of the
-    most famous historical landmarks in Karnataka. It was the royal
-    residence of the Wadiyar dynasty, which ruled the Kingdom of Mysore.
+    mainCredit:
+    "https://commons.wikimedia.org/wiki/File:Mysore_palace_front_view_001.jpg",
 
-    The present palace was designed by British architect Henry Irwin.
-    Construction began in 1897 and was completed in 1912.
-    The palace is known for its grand domes, beautiful arches,
-    decorative doors, colourful glasswork and royal collections.
-
-    The palace combines different architectural influences and
-    represents the artistic and cultural heritage of Mysuru.
-    `,
-
-    quickInfo: [
-        ["Location", "Mysuru, Karnataka"],
-        ["Also known as", "Amba Vilas Palace"],
-        ["Architect", "Henry Irwin"],
-        ["Completed", "1912"],
-        ["Royal family", "Wadiyar dynasty"],
-        ["Architecture", "Indo-Saracenic"]
-    ],
-
-    architecture: `
-    The palace follows the Indo-Saracenic architectural style.
-    It combines elements associated with Hindu, Islamic, Rajput
-    and Gothic architecture.
-
-    Its main structure has three storeys, with impressive domes,
-    arches, balconies and decorated pillars. Grey granite,
-    marble details and colourful glasswork add to its beauty.
-    `,
+    history:
+    "Mysore Palace, also known as Amba Vilas Palace, is one of Karnataka's most famous historical landmarks. It was the royal residence of the Wadiyar dynasty. The present palace was designed by architect Henry Irwin and completed in 1912. It is famous for its Indo-Saracenic architecture, royal halls, decorated interiors, paintings and historical importance.",
 
     facts: [
-        "The present palace was completed in 1912.",
-        "It was designed by architect Henry Irwin.",
-        "The palace is also called Amba Vilas Palace.",
-        "The palace is an important centre of Mysuru Dasara celebrations.",
-        "The Golden Throne is displayed during the Dasara festival.",
-        "The palace is illuminated on selected special occasions."
+        "Also known as Amba Vilas Palace",
+        "Associated with the Wadiyar royal family",
+        "Designed by architect Henry Irwin",
+        "The present palace was completed in 1912",
+        "Famous for Indo-Saracenic architecture",
+        "A major attraction during Mysuru Dasara"
     ],
 
     attractions: [
 
         {
-            name: "Public Durbar Hall",
-            searches: [
-                "Mysore Palace Public Durbar Hall interior",
-                "Mysuru Palace Durbar Hall pillars"
-            ],
-            description: `
-            The Public Durbar Hall was used for royal gatherings
-            and public ceremonies. It is known for its decorated
-            pillars, colourful ceiling and impressive royal design.
-            `
+            title: "Public Durbar Hall",
+
+            description:
+            "A grand royal hall used for public gatherings and ceremonies. It is known for its decorated pillars, colourful interiors and impressive royal design.",
+
+            image: photo("DURBAR HALL INSIDE MYSORE PALACE.jpg"),
+
+            credit:
+            "https://commons.wikimedia.org/wiki/File:DURBAR_HALL_INSIDE_MYSORE_PALACE.jpg"
         },
 
         {
-            name: "Ambavilasa Hall",
-            searches: [
-                "Mysore Palace Ambavilasa Hall interior",
-                "Mysuru Palace private Durbar Hall"
-            ],
-            description: `
-            Ambavilasa was the private audience hall of the Maharaja.
-            It is famous for its richly decorated doors, ornamental
-            details and beautiful interior design.
-            `
+            title: "Royal Paintings",
+
+            description:
+            "The palace contains historical paintings and murals created by artists. These paintings depict royal ceremonies, processions, important events and scenes connected with the Wadiyar kings. They offer a glimpse into the artistic traditions and royal history of Mysuru.",
+
+            image: photo("A painting Inside Mysore Palace.jpg"),
+
+            credit:
+            "https://commons.wikimedia.org/wiki/File:A_painting_Inside_Mysore_Palace.jpg"
         },
 
         {
-            name: "Kalyana Mantapa",
-            searches: [
-                "Mysore Palace Kalyana Mantapa stained glass",
-                "Mysuru Palace marriage pavilion interior"
-            ],
-            description: `
-            Kalyana Mantapa is the palace marriage pavilion.
-            It is especially known for its octagonal shape,
-            stained-glass ceiling and decorative floor patterns.
-            `
+            title: "Palace Architecture",
+
+            description:
+            "The palace is built in the Indo-Saracenic style, combining Indian, Islamic, Rajput and Gothic influences. Its decorated arches, colourful pillars, stained-glass details, domes and ornamental interiors make it distinctive.",
+
+            image: photo("Interior of Mysore Palace.png"),
+
+            credit:
+            "https://commons.wikimedia.org/wiki/File:Interior_of_Mysore_Palace.png"
         },
 
         {
-            name: "Golden Howdah",
-            searches: [
-                "Mysore Palace golden howdah Chinnada Ambari",
-                "Mysore golden elephant howdah"
-            ],
-            description: `
-            The Golden Howdah, also called Chinnada Ambari,
-            is a famous royal elephant seat associated with
-            the Mysuru Dasara procession.
-            `
+            title: "Kalyana Mantapa",
+
+            description:
+            "The royal Marriage Pavilion is one of the most impressive areas of the palace. It is known for its colourful stained-glass ceiling, glazed flooring and decorative interior. The surrounding walls also contain paintings of royal ceremonies and festivals.",
+
+            image: photo("Kalyana mantapa - Mysore palace.jpg"),
+
+            credit:
+            "https://commons.wikimedia.org/wiki/File:Kalyana_mantapa_-_Mysore_palace.jpg"
         },
 
         {
-            name: "Residential Museum",
-            searches: [
-                "Mysore Palace residential museum exhibits",
-                "Mysuru Palace royal museum collection"
-            ],
-            description: `
-            The Residential Museum preserves objects associated
-            with the royal family's life and history. It helps
-            visitors understand the lifestyle of the Wadiyars.
-            `
-        },
+            title: "Palace Courtyard",
 
-        {
-            name: "Palace Temples",
-            searches: [
-                "Mysore Palace Shweta Varahaswamy temple",
-                "Mysore Palace temple exterior"
-            ],
-            description: `
-            The palace complex includes temples and shrines.
-            Shweta Varahaswamy Temple is one of the notable
-            religious places within the complex.
-            `
-        },
+            description:
+            "The palace courtyard is an open architectural space surrounded by palace structures. It gives visitors a view of the palace's impressive layout and royal surroundings.",
 
-        {
-            name: "Royal Paintings and Portrait Gallery",
-            searches: [
-                "Mysore Palace royal paintings gallery",
-                "Mysore Palace Raja Ravi Varma paintings",
-                "Mysore Palace royal family portraits paintings",
-                "Mysore Palace historical paintings gallery"
-            ],
-            description: `
-            The palace contains paintings and portraits connected
-            with the Wadiyar royal family and the history of Mysore.
-            These artworks reflect royal traditions, important
-            historical events and the artistic heritage of Mysuru.
-            `
+            image: photo("A Courtyard of Amba Vilas Palace (Mysuru Palace), during day.jpg"),
+
+            credit:
+            "https://commons.wikimedia.org/wiki/File:A_Courtyard_of_Amba_Vilas_Palace_(Mysuru_Palace),_during_day.jpg"
         }
+
+    ],
+
+    events: [
+
+        {
+            title: "Jamboo Savari",
+
+            description:
+            "A traditional procession held as part of Mysuru Dasara celebrations. It is known for its decorated royal elephant and ceremonial procession.",
+
+            image: photo("Mysore ambari.jpg"),
+
+            credit:
+            "https://commons.wikimedia.org/wiki/Category:Mysore_Dasara"
+        },
+
+        {
+            title: "Classical Music Performances",
+
+            description:
+            "Mysuru has a rich classical music tradition. Music concerts and performances are an important part of the city's cultural identity.",
+
+            image: photo("Concert Mysorepalace.jpg"),
+
+            credit:
+            "https://commons.wikimedia.org/wiki/File:Concert_Mysorepalace.jpg"
+        },
+
+        {
+            title: "Traditional Dance",
+
+            description:
+            "Karnataka folk dance performances are an important part of the state's cultural heritage. Yakshagana combines dance, music, costumes and storytelling.",
+
+            image: photo("Yakshagana .jpg"),
+
+            credit:
+            "https://commons.wikimedia.org/wiki/File:Yakshagana_.jpg"
+        }
+
+    ],
+
+    culture: [
+
+        {
+            title: "Music and Art",
+
+            description:
+            "Mysuru is known for classical music, veena performances and the traditional Mysore painting style. These art forms have contributed to the city's cultural identity.",
+
+            image: photo("Concert Mysorepalace.jpg"),
+
+            credit:
+            "https://commons.wikimedia.org/wiki/File:Concert_Mysorepalace.jpg"
+        },
+
+        {
+            title: "Traditional Crafts",
+
+            description:
+            "Mysuru is famous for rosewood inlay, sandalwood carving and Mysore painting. Rosewood inlay involves placing decorative materials into wooden surfaces to create detailed designs.",
+
+            image: photo("Wood inlay Mysore.jpg"),
+
+            credit:
+            "https://commons.wikimedia.org/wiki/Category:Wood_inlay"
+        },
+
+        {
+            title: "Traditional Clothing",
+
+            description:
+            "Mysore silk sarees are well known for their smooth silk fabric and golden zari work. They are an important part of the region's textile heritage.",
+
+            image: photo("Mysore Silk Saree.jpg"),
+
+            credit:
+            "https://commons.wikimedia.org/wiki/Category:Mysore_silk_sarees"
+        },
+
+        {
+            title: "Local Traditions",
+
+            description:
+            "Mysuru's cultural traditions include royal ceremonies, classical music, traditional arts and the famous Dasara procession.",
+
+            image: photo("Mysore ambari.jpg"),
+
+            credit:
+            "https://commons.wikimedia.org/wiki/Category:Mysore_Dasara"
+        }
+
+    ],
+
+    food: [
+
+        {
+            title: "Mysore Pak",
+
+            description:
+            "Mysore Pak is a famous sweet that originated in Mysuru. It is traditionally prepared using gram flour, sugar and ghee.",
+
+            image: photo("Ghee Mysore Pak.jpg"),
+
+            credit:
+            "https://commons.wikimedia.org/wiki/File:Ghee_Mysore_Pak.jpg"
+        },
+
+        {
+            title: "Mysore Masala Dosa",
+
+            description:
+            "Mysore Masala Dosa is a popular local food speciality. It is a crispy dosa served with a spicy filling and chutney.",
+
+            image: photo("Mysore Masala Dosa 2026 01.jpg"),
+
+            credit:
+            "https://commons.wikimedia.org/wiki/Category:Mysore_Masala_Dosa"
+        },
+
+        {
+            title: "Mysore Traditional Sweets",
+
+            description:
+            "Mysuru is known for its sweet-making traditions. Mysore Pak is among the city's best-known food specialities.",
+
+            image: photo("Mysore pak.jpg"),
+
+            credit:
+            "https://commons.wikimedia.org/wiki/Category:Mysore_Pak"
+        }
+
     ]
+
 },
 
-{
+
+/* =====================================
+   HAMPI INFORMATION
+===================================== */
+
+hampi: {
+
     name: "Hampi",
-    aliases: ["hampi", "vijayanagara", "vijayanagar empire"],
 
-    mainSearch: [
-        "Hampi Karnataka landscape",
-        "Hampi panoramic view",
-        "Hampi Vijayanagara ruins wide view",
-        "Hampi aerial view Karnataka",
-        "Hampi historical monuments landscape"
-    ],
+    /* CHANGED MAIN PHOTO: HAMPI SCENIC VIEW */
+    mainImage:
+    photo("Hampi, India, Hampi landscape.jpg"),
 
-    history: `
-    Hampi is a famous historical site in Karnataka and was once
-    the capital of the Vijayanagara Empire. The city became a
-    major centre of trade, culture, religion and architecture.
+    mainCredit:
+    "https://commons.wikimedia.org/wiki/File:Hampi,_India,_Hampi_landscape.jpg",
 
-    The Vijayanagara Empire was founded in 1336 by Harihara and
-    Bukka. During its height, Hampi had grand temples, royal
-    buildings, markets, water structures and strong fortifications.
-
-    The city was affected by the events following the Battle of
-    Talikota in 1565. Today, its surviving monuments provide
-    evidence of the region's remarkable history.
-    `,
-
-    quickInfo: [
-        ["Location", "Vijayanagara district, Karnataka"],
-        ["Historic kingdom", "Vijayanagara Empire"],
-        ["Empire founded", "1336"],
-        ["UNESCO status", "World Heritage Site"],
-        ["Recognised by UNESCO", "1986"],
-        ["Famous for", "Temples, ruins and stone architecture"]
-    ],
-
-    architecture: `
-    Hampi is famous for its Vijayanagara architectural style.
-    Many monuments were built using granite and other local
-    materials. Its architecture includes large gateways,
-    carved pillars, temple towers, mandapas and royal buildings.
-
-    The site also contains old market streets, stepped tanks,
-    water channels and remains of the royal and sacred areas.
-    `,
+    history:
+    "Hampi is a historic town in Karnataka and was the capital of the Vijayanagara Empire. It is famous for its ancient temples, stone monuments, royal structures, historic market streets and impressive rocky landscape. Hampi is recognised as a UNESCO World Heritage Site. The ruins spread across a large area and show the remarkable achievements of the Vijayanagara rulers in architecture, sculpture, trade and urban planning.",
 
     facts: [
-        "Hampi was the capital of the Vijayanagara Empire.",
-        "The Vijayanagara Empire was founded in 1336.",
-        "Hampi was recognised as a UNESCO World Heritage Site in 1986.",
-        "The Tungabhadra River flows through the Hampi region.",
-        "The site contains temples, markets, royal structures and water systems.",
-        "Hampi is known for its impressive granite monuments."
+        "Associated with the Vijayanagara Empire",
+        "Recognised as a UNESCO World Heritage Site",
+        "Famous for ancient temples and stone architecture",
+        "Known for its rocky landscape and historic monuments",
+        "Located near the Tungabhadra River",
+        "The Vittala Temple complex is famous for its Stone Chariot",
+        "The historic site includes royal, religious and market areas"
     ],
 
     attractions: [
 
         {
-            name: "Stone Chariot",
-            searches: [
-                "Hampi Vittala temple stone chariot full view",
-                "Hampi stone chariot Karnataka"
-            ],
-            description: `
-            The Stone Chariot is one of Hampi's best-known monuments.
-            It is a granite structure located in the Vittala Temple
-            complex and represents a ceremonial chariot.
-            `
+            title: "Virupaksha Temple",
+
+            description:
+            "An important historic temple dedicated to Lord Shiva. The temple is one of Hampi's major religious and architectural landmarks and remains an active place of worship.",
+
+            image: photo("Hampi virupaksha temple.jpg"),
+
+            credit:
+            "https://commons.wikimedia.org/wiki/File:Hampi_virupaksha_temple.jpg"
         },
 
         {
-            name: "Vittala Temple",
-            searches: [
-                "Hampi Vijaya Vittala temple exterior",
-                "Hampi Vittala temple musical pillars mandapa"
-            ],
-            description: `
-            The Vijaya Vittala Temple is famous for its impressive
-            architecture and carved pillars. The complex includes
-            the iconic Stone Chariot and the Ranga Mantapa.
-            `
+            title: "Vittala Temple",
+
+            description:
+            "A famous temple complex dedicated to Lord Vishnu. It is known for its detailed stone architecture, musical pillars and the famous Stone Chariot.",
+
+            image: photo("VVT Hampi.jpg"),
+
+            credit:
+            "https://commons.wikimedia.org/wiki/File:VVT_Hampi.jpg"
         },
 
         {
-            name: "Virupaksha Temple",
-            searches: [
-                "Hampi Virupaksha temple full exterior gopuram",
-                "Hampi Virupaksha temple entrance"
-            ],
-            description: `
-            Virupaksha Temple is an important temple in Hampi.
-            It is dedicated to Lord Shiva and remains an active
-            place of worship. Its tall entrance tower is a
-            prominent feature of the landscape.
-            `
+            title: "Stone Chariot",
+
+            description:
+            "The famous stone chariot is a shrine dedicated to Garuda and is located inside the Vittala Temple complex. It is one of the most recognised monuments of Hampi.",
+
+            image: photo("Hampi chariot.jpg"),
+
+            credit:
+            "https://commons.wikimedia.org/wiki/File:Hampi_chariot.jpg"
         },
 
         {
-            name: "Royal Enclosure",
-            searches: [
-                "Hampi Royal Enclosure archaeological ruins",
-                "Hampi royal enclosure Mahanavami Dibba"
-            ],
-            description: `
-            The Royal Enclosure contains remains of structures
-            connected with the rulers of Vijayanagara. It includes
-            platforms, water structures and other important remains.
-            `
+            title: "Lotus Mahal",
+
+            description:
+            "Lotus Mahal is an elegant royal structure located in the Zenana Enclosure. Its arches, domes and symmetrical design combine different architectural influences. It is one of the best-known structures in Hampi.",
+
+            image: photo("Lotus Mahal , Hampi.jpg"),
+
+            credit:
+            "https://commons.wikimedia.org/wiki/File:Lotus_Mahal_,_Hampi.jpg"
         },
 
         {
-            name: "Lotus Mahal",
-            searches: [
-                "Hampi Lotus Mahal full building exterior",
-                "Hampi Zenana enclosure Lotus Mahal"
-            ],
-            description: `
-            Lotus Mahal is a beautiful palace structure known
-            for its curved arches and symmetrical design.
-            Its appearance resembles the shape of a lotus.
-            `
+            title: "Queen's Bath",
+
+            description:
+            "Queen's Bath is a historic royal bathing structure. Its exterior is relatively simple, while its interior features decorated corridors, arches and a central bathing area. It reflects the architectural skill of the Vijayanagara period.",
+
+            image: photo("Queen's Bath Hampi.jpg"),
+
+            credit:
+            "https://commons.wikimedia.org/wiki/File:Queen%27s_Bath_Hampi.jpg"
         },
 
         {
-            name: "Elephant Stables",
-            searches: [
-                "Hampi elephant stables full exterior",
-                "Hampi royal elephant stable domes"
-            ],
-            description: `
-            The Elephant Stables are a large historic building
-            with a series of chambers and distinctive domes.
-            They are associated with the royal elephants
-            of the Vijayanagara period.
-            `
+            title: "Elephant Stables",
+
+            description:
+            "The Elephant Stables were used to house royal elephants during the Vijayanagara period. The structure has a row of large chambers with impressive arched entrances and domed roofs.",
+
+            image: photo("Elephant Stables in Hampi.jpg"),
+
+            credit:
+            "https://commons.wikimedia.org/wiki/File:Elephant_Stables_in_Hampi.jpg"
         },
 
         {
-            name: "Matanga Hill",
-            searches: [
-                "Hampi Matanga hill panoramic view",
-                "Matanga hill Hampi landscape"
-            ],
-            description: `
-            Matanga Hill is a well-known natural landmark in Hampi.
-            It offers wide views of the surrounding rocky landscape,
-            temples and the Tungabhadra River region.
-            `
+            title: "Hemakuta Hill",
+
+            description:
+            "Hemakuta Hill is known for its historic temples, stone structures and views of the Hampi landscape. It is an important area for understanding the religious and architectural history of Hampi.",
+
+            image: photo("Hemakuta Hill Temples-Hampi.jpg"),
+
+            credit:
+            "https://commons.wikimedia.org/wiki/Category:Hemakuta_Hill"
         },
 
         {
-            name: "Hemakuta Hill",
-            searches: [
-                "Hampi Hemakuta hill temples landscape",
-                "Hemakuta hill Hampi stone temples"
-            ],
-            description: `
-            Hemakuta Hill is known for its cluster of ancient
-            temples and shrines. The hill provides a view of
-            the historic temple landscape around Hampi.
-            `
+            title: "Sasivekalu Ganesha",
+
+            description:
+            "A large monolithic statue of Lord Ganesha located on Hemakuta Hill. It is an important example of Vijayanagara-period sculpture.",
+
+            image: photo("14th century Sasivekalu Ganesha Hindu Temple, Hampi Karnataka India.jpg"),
+
+            credit:
+            "https://commons.wikimedia.org/wiki/Category:Sasivekalu_Ganesha"
         }
+
+    ],
+
+    events: [
+
+        {
+            title: "Hampi Utsav",
+
+            description:
+            "A cultural festival featuring music concerts, dance performances and artistic programmes celebrating Hampi's heritage.",
+
+            image: photo("Jaltarang music concert by Vidushi Shashikala Dani at Hampi Utsav.jpg"),
+
+            credit:
+            "https://commons.wikimedia.org/wiki/Category:Hampi_Utsav"
+        },
+
+        {
+            title: "Janapada Folk Performances",
+
+            description:
+            "Traditional folk musicians perform regional music using traditional instruments. Folk arts are an important part of Karnataka's cultural heritage.",
+
+            image: photo("Folk musicians at Hippy village (Hampi).jpg"),
+
+            credit:
+            "https://commons.wikimedia.org/wiki/Category:Hampi"
+        },
+
+        {
+            title: "Traditional Cultural Programmes",
+
+            description:
+            "Festival parades and artistic displays help showcase the cultural heritage of the Hampi region.",
+
+            image: photo("Hampi - Parade Float for Hampi Festival.jpg"),
+
+            credit:
+            "https://commons.wikimedia.org/wiki/Category:Hampi"
+        }
+
+    ],
+
+    culture: [
+
+        {
+            title: "Folk Music and Dance",
+
+            description:
+            "Folk music and traditional performances represent the cultural heritage of Karnataka and the Hampi region.",
+
+            image: photo("Folk musicians at Hippy village (Hampi).jpg"),
+
+            credit:
+            "https://commons.wikimedia.org/wiki/Category:Hampi"
+        },
+
+        {
+            title: "Traditional Art and Architecture",
+
+            description:
+            "Hampi's stone carvings, temple pillars and sculptures reflect the artistic achievements of the Vijayanagara period.",
+
+            image: photo("Temple Hall, Vijaya Vittala Temple, Hampi.jpg"),
+
+            credit:
+            "https://commons.wikimedia.org/wiki/Category:Vijaya_Vittala_Temple"
+        },
+
+        {
+            title: "Traditional Crafts",
+
+            description:
+            "Handmade products and handicrafts displayed in the Hampi region represent the work of local artisans.",
+
+            image: photo("Handicrafts at hampi PC MurugaNandu.jpg"),
+
+            credit:
+            "https://commons.wikimedia.org/wiki/Category:Hampi"
+        },
+
+        {
+            title: "Local Traditions",
+
+            description:
+            "Temple traditions, folk performances, local crafts and cultural celebrations are important parts of the region's heritage.",
+
+            image: ""
+        }
+
+    ],
+
+    food: [
+
+        {
+            title: "Jolada Rotti Meal",
+
+            description:
+            "Jolada rotti is a traditional North Karnataka flatbread made from jowar flour. It is commonly served with ennegai, chutney pudi and vegetable dishes.",
+
+            image: photo("Jolad Rotti Meal.jpg"),
+
+            credit:
+            "https://commons.wikimedia.org/wiki/Category:Jolada_rotti"
+        },
+
+        {
+            title: "North Karnataka Thali",
+
+            description:
+            "A traditional regional meal that may include jolada rotti, ennegai, zunka, chutney pudi, vegetables and curd. These foods are associated with the wider North Karnataka region, not only Hampi.",
+
+            image: photo("North Karnataka thali with jolada rotti.jpg"),
+
+            credit:
+            "https://commons.wikimedia.org/wiki/Category:North_Karnataka_cuisine"
+        },
+
+        {
+            title: "Jolada Rotti and Ennegai",
+
+            description:
+            "Ennegai is a stuffed brinjal curry commonly served with jolada rotti in North Karnataka cuisine.",
+
+            image: photo("North Karnataka meal with jolada rotti and fresh greens.jpg"),
+
+            credit:
+            "https://commons.wikimedia.org/wiki/Category:North_Karnataka_cuisine"
+        }
+
     ]
+
 }
-];
 
-const results = document.getElementById("results");
-const message = document.getElementById("message");
-const searchInput = document.getElementById("searchInput");
-const searchButton = document.getElementById("searchButton");
+};
 
-// Wikimedia Commons image search.
-async function getCommonsImages(searchTerm) {
 
-    const url = new URL(
-        "https://commons.wikimedia.org/w/api.php"
-    );
+/* =====================================
+   SAFE TEXT DISPLAY
+===================================== */
 
-    const params = new URLSearchParams({
-        action: "query",
-        generator: "search",
-        gsrsearch: "filetype:bitmap " + searchTerm,
-        gsrnamespace: "6",
-        gsrlimit: "20",
-        prop: "imageinfo",
-        iiprop: "url",
-        iiurlwidth: "1400",
-        format: "json",
-        origin: "*"
-    });
+function escapeHTML(value) {
+    return String(value).replace(/[&<>"']/g, char => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#39;"
+    })[char]);
+}
 
-    url.search = params.toString();
 
-    try {
-        const response = await fetch(url);
+/* =====================================
+   HOME AND SEARCH
+===================================== */
 
-        if (!response.ok) {
-            throw new Error("Image service response error");
-        }
+function goHome() {
+    document.getElementById("result").innerHTML = `
+        <div class="welcome">
+            <h2>Welcome to Karnataka Heritage Explorer</h2>
+            <p>
+                Discover historical monuments, cultural events,
+                traditions, art and heritage of Karnataka.
+                Search for Mysore Palace or Hampi to begin exploring.
+            </p>
+        </div>`;
+}
 
-        const data = await response.json();
+function searchPlace() {
 
-        if (!data.query || !data.query.pages) {
-            return [];
-        }
+    const value = document.getElementById("searchInput")
+        .value.trim().toLowerCase();
 
-        return Object.values(data.query.pages).map(page => ({
-            title: page.title || "",
-            url: page.imageinfo?.[0]?.thumburl ||
-                 page.imageinfo?.[0]?.url || ""
-        })).filter(item => item.url);
-
-    } catch (error) {
-        console.error("Image search error:", error);
-        return [];
+    if (
+        value.includes("mysore") ||
+        value.includes("mysuru") ||
+        value.includes("amba vilas")
+    ) {
+        showPlace("mysore");
+    }
+    else if (
+        value.includes("hampi") ||
+        value.includes("vijayanagara")
+    ) {
+        showPlace("hampi");
+    }
+    else {
+        document.getElementById("result").innerHTML = `
+            <div class="welcome">
+                <h2>Explore Karnataka Heritage</h2>
+                <p>Please search for Mysore Palace or Hampi.</p>
+            </div>`;
     }
 }
 
-// Check whether an image loads.
-function checkImage(url) {
-    return new Promise(resolve => {
 
-        const img = new Image();
+/* =====================================
+   IMAGE DISPLAY
+   Remove card when its image fails
+===================================== */
 
-        img.onload = () => resolve(true);
-        img.onerror = () => resolve(false);
+function createImage(imageUrl, altText, creditUrl, cardElement) {
 
-        img.src = url;
-    });
-}
+    if (!imageUrl) return null;
 
-// Image title matching.
-function titleScore(title, searchTerm) {
-
-    const cleanTitle = title.toLowerCase();
-
-    const words = searchTerm.toLowerCase()
-        .replace(/[^a-z0-9 ]/g, " ")
-        .split(/\s+/)
-        .filter(word => word.length > 2);
-
-    let score = 0;
-
-    for (const word of words) {
-        if (cleanTitle.includes(word)) {
-            score++;
-        }
-    }
-
-    return score;
-}
-
-// Original attraction image search.
-async function findImage(searchTerms, excludedWords = []) {
-
-    let candidates = [];
-
-    for (const term of searchTerms) {
-
-        const images = await getCommonsImages(term);
-
-        candidates = candidates.concat(
-            images.map(image => ({
-                ...image,
-                score: titleScore(image.title, term)
-            }))
-        );
-    }
-
-    const unique = [
-        ...new Map(candidates.map(item => [item.url, item])).values()
-    ];
-
-    unique.sort((a, b) => b.score - a.score);
-
-    for (const item of unique) {
-
-        const title = item.title.toLowerCase();
-
-        if (excludedWords.some(word => title.includes(word))) {
-            continue;
-        }
-
-        if (item.score < 2) continue;
-
-        if (await checkImage(item.url)) {
-            return item.url;
-        }
-    }
-
-    return null;
-}
-
-// Main image search with place-specific matching.
-async function findMainImage(searchTerms, placeName, excludedWords = []) {
-
-    let candidates = [];
-
-    for (const term of searchTerms) {
-
-        const images = await getCommonsImages(term);
-
-        candidates = candidates.concat(
-            images.map(image => ({
-                ...image,
-                score: titleScore(image.title, term)
-            }))
-        );
-    }
-
-    const unique = [
-        ...new Map(candidates.map(item => [item.url, item])).values()
-    ];
-
-    unique.sort((a, b) => b.score - a.score);
-
-    const place = placeName.toLowerCase();
-
-    for (const item of unique) {
-
-        const title = item.title.toLowerCase();
-
-        const correctPlace =
-            place === "mysore palace"
-                ? title.includes("mysore") &&
-                  title.includes("palace")
-                : place === "hampi"
-                    ? title.includes("hampi")
-                    : false;
-
-        if (!correctPlace) continue;
-
-        if (excludedWords.some(word => title.includes(word))) {
-            continue;
-        }
-
-        if (await checkImage(item.url)) {
-            return item.url;
-        }
-    }
-
-    return null;
-}
-
-// Build information boxes.
-function createQuickInfo(items) {
-
-    return `
-        <div class="info-grid">
-            ${items.map(item => `
-                <div class="info-box">
-                    <h4>${item[0]}</h4>
-                    <p>${item[1]}</p>
-                </div>
-            `).join("")}
-        </div>
-    `;
-}
-
-// Display attractions.
-async function createAttraction(attraction, grid) {
-
-    const imageUrl = await findImage(attraction.searches);
-
-    if (!imageUrl) return false;
-
-    const card = document.createElement("div");
-    card.className = "attraction";
+    const wrapper = document.createElement("div");
 
     const img = document.createElement("img");
+
     img.src = imageUrl;
-    img.alt = attraction.name;
+    img.alt = altText;
     img.loading = "lazy";
 
-    const content = document.createElement("div");
-    content.className = "attraction-content";
+    img.onerror = function() {
 
-    const heading = document.createElement("h4");
-    heading.textContent = attraction.name;
-
-    const paragraph = document.createElement("p");
-    paragraph.textContent = attraction.description.trim();
-
-    content.appendChild(heading);
-    content.appendChild(paragraph);
-
-    card.appendChild(img);
-    card.appendChild(content);
-
-    grid.appendChild(card);
-
-    return true;
-}
-
-// Display one heritage place.
-async function showPlace(place) {
-
-    const section = document.createElement("section");
-    section.className = "place";
-
-    const heading = document.createElement("h2");
-    heading.textContent = place.name;
-
-    const loading = document.createElement("p");
-    loading.className = "loading";
-    loading.textContent = "Loading photographs...";
-
-    section.appendChild(heading);
-    section.appendChild(loading);
-    results.appendChild(section);
-
-    const excludedMain = [
-        "interior",
-        "inside",
-        "hall",
-        "room",
-        "closeup",
-        "close-up",
-        "painting",
-        "museum",
-        "ceiling",
-        "corridor"
-    ];
-
-    const mainImage = await findMainImage(
-        place.mainSearch,
-        place.name,
-        excludedMain
-    );
-
-    loading.remove();
-
-    if (mainImage) {
-
-        const hero = document.createElement("img");
-        hero.className = "hero-image";
-        hero.src = mainImage;
-        hero.alt = place.name + " main photograph";
-
-        section.appendChild(hero);
-
-    } else {
-
-        const noImage = document.createElement("p");
-        noImage.textContent =
-            "Main photograph is temporarily unavailable.";
-        section.appendChild(noImage);
-    }
-
-    // History.
-    const historyTitle = document.createElement("h3");
-    historyTitle.className = "section-title";
-    historyTitle.textContent = "History and Background";
-    section.appendChild(historyTitle);
-
-    const history = document.createElement("p");
-    history.className = "description";
-    history.textContent = place.history.trim();
-    section.appendChild(history);
-
-    // Quick information.
-    const quickTitle = document.createElement("h3");
-    quickTitle.className = "section-title";
-    quickTitle.textContent = "Quick Information";
-    section.appendChild(quickTitle);
-
-    section.insertAdjacentHTML(
-        "beforeend",
-        createQuickInfo(place.quickInfo)
-    );
-
-    // Architecture.
-    const architectureTitle = document.createElement("h3");
-    architectureTitle.className = "section-title";
-    architectureTitle.textContent = "Architecture";
-    section.appendChild(architectureTitle);
-
-    const architecture = document.createElement("p");
-    architecture.className = "description";
-    architecture.textContent = place.architecture.trim();
-    section.appendChild(architecture);
-
-    // Interesting facts.
-    const factsTitle = document.createElement("h3");
-    factsTitle.className = "section-title";
-    factsTitle.textContent = "Interesting Facts";
-    section.appendChild(factsTitle);
-
-    const factsList = document.createElement("ul");
-    factsList.className = "facts";
-
-    place.facts.forEach(fact => {
-
-        const li = document.createElement("li");
-        li.textContent = fact;
-
-        factsList.appendChild(li);
-    });
-
-    section.appendChild(factsList);
-
-    // Attractions.
-    const attractionTitle = document.createElement("h3");
-    attractionTitle.className = "section-title";
-    attractionTitle.textContent =
-        "Important Attractions and Their Photographs";
-
-    section.appendChild(attractionTitle);
-
-    const grid = document.createElement("div");
-    grid.className = "attraction-grid";
-    section.appendChild(grid);
-
-    const status = document.createElement("p");
-    status.className = "loading";
-    status.textContent = "Finding attraction photographs...";
-    section.appendChild(status);
-
-    let visibleCount = 0;
-
-    for (const attraction of place.attractions) {
-
-        const added = await createAttraction(attraction, grid);
-
-        if (added) visibleCount++;
-    }
-
-    status.remove();
-
-    if (visibleCount === 0) {
-        attractionTitle.remove();
-    }
-}
-
-// FIXED SEARCH FUNCTION.
-async function searchPlaces() {
-
-    const query = searchInput.value.trim().toLowerCase();
-
-    results.innerHTML = "";
-
-    if (!query) {
-
-        message.textContent = "Please enter a place name.";
-        searchInput.focus();
-
-        return;
-    }
-
-    const matches = places.filter(place => {
-
-        return place.aliases.some(alias => {
-
-            return alias.includes(query) ||
-                   query.includes(alias);
-        });
-    });
-
-    if (matches.length === 0) {
-
-        message.textContent =
-            "No matching place found. Try Mysore Palace or Hampi.";
-
-        return;
-    }
-
-    searchButton.disabled = true;
-    searchButton.textContent = "Searching...";
-
-    try {
-
-        message.textContent = "Loading information and photographs...";
-
-        for (const place of matches) {
-            await showPlace(place);
+        if (cardElement) {
+            cardElement.remove();
+        } else {
+            wrapper.remove();
         }
 
-        message.textContent = "Showing results for: " + query;
+    };
 
-    } catch (error) {
+    wrapper.appendChild(img);
 
-        console.error("Search error:", error);
+    if (creditUrl) {
 
-        message.textContent =
-            "Something went wrong. Please refresh and try again.";
+        const credit = document.createElement("div");
+        credit.className = "photo-credit";
 
-    } finally {
+        const link = document.createElement("a");
 
-        searchButton.disabled = false;
-        searchButton.textContent = "Search";
+        link.href = creditUrl;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = "View photograph source";
+
+        credit.appendChild(link);
+        wrapper.appendChild(credit);
+    }
+
+    return wrapper;
+}
+
+
+/* =====================================
+   CARD DISPLAY
+===================================== */
+
+function renderCards(items, containerId) {
+
+    const container = document.getElementById(containerId);
+
+    if (!container) return;
+
+    container.innerHTML = "";
+
+    items.forEach(item => {
+
+        const card = document.createElement("article");
+        card.className = "card";
+
+        const content = document.createElement("div");
+        content.className = "card-content";
+
+        const heading = document.createElement("h3");
+        heading.textContent = item.title || item.name;
+
+        const paragraph = document.createElement("p");
+        paragraph.textContent = item.description;
+
+        content.appendChild(heading);
+        content.appendChild(paragraph);
+
+        if (item.image) {
+
+            const imageArea = createImage(
+                item.image,
+                item.title || item.name,
+                item.credit,
+                card
+            );
+
+            if (imageArea) {
+                card.appendChild(imageArea);
+            }
+        }
+
+        card.appendChild(content);
+        container.appendChild(card);
+    });
+}
+
+
+/* =====================================
+   DISPLAY PLACE
+===================================== */
+
+function showPlace(key) {
+
+    const place = places[key];
+
+    if (!place) return;
+
+    document.getElementById("result").innerHTML = `
+
+        <section>
+            <h2>${escapeHTML(place.name)}</h2>
+            <div id="mainPhotoArea"></div>
+
+            <div class="description">
+                <h2>Historical Information</h2>
+                <p>${escapeHTML(place.history)}</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Famous Features</h2>
+            <div class="description">
+                <ul>
+                    ${place.facts.map(fact =>
+                        `<li>${escapeHTML(fact)}</li>`
+                    ).join("")}
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>Historical Attractions</h2>
+            <div class="cards" id="attractionCards"></div>
+        </section>
+
+        <section>
+            <h2>Cultural Events</h2>
+            <div class="cards" id="eventCards"></div>
+        </section>
+
+        <section>
+            <h2>Local Culture and Traditions</h2>
+            <div class="cards" id="cultureCards"></div>
+        </section>
+
+        <section>
+            <h2>Famous Local Food</h2>
+            <div class="cards" id="foodCards"></div>
+        </section>
+    `;
+
+    const mainArea = document.getElementById("mainPhotoArea");
+
+    const mainImage = createImage(
+        place.mainImage,
+        place.name + " main photograph",
+        place.mainCredit,
+        null
+    );
+
+    if (mainImage) {
+        mainImage.querySelector("img").className = "main-photo";
+        mainArea.appendChild(mainImage);
+    }
+
+    renderCards(place.attractions, "attractionCards");
+    renderCards(place.events, "eventCards");
+    renderCards(place.culture, "cultureCards");
+    renderCards(place.food, "foodCards");
+
+    const additionalEvents = getEvents(key);
+
+    if (additionalEvents.length > 0) {
+        renderCards(
+            [...place.events, ...additionalEvents],
+            "eventCards"
+        );
     }
 }
 
-// Attach button click event.
-searchButton.addEventListener("click", searchPlaces);
 
-// Attach Enter key event.
-searchInput.addEventListener("keydown", function(event) {
+/* =====================================
+   ADMIN DASHBOARD
+===================================== */
 
-    if (event.key === "Enter") {
-        searchPlaces();
+function getEvents(key) {
+
+    let events = [];
+
+    try {
+        events = JSON.parse(
+            localStorage.getItem("heritageEvents") || "[]"
+        );
+    } catch (error) {
+        events = [];
     }
-});
+
+    return events
+        .filter(event => event.place === key)
+        .map(event => ({
+            title: event.name,
+            description: event.description,
+            image: event.image,
+            credit: ""
+        }));
+}
+
+function toggleAdmin() {
+
+    const panel = document.getElementById("adminPanel");
+
+    panel.style.display =
+        panel.style.display === "block" ? "none" : "block";
+
+    renderAdmin();
+}
+
+function addEvent() {
+
+    const name =
+        document.getElementById("eventName").value.trim();
+
+    const place =
+        document.getElementById("eventPlace").value;
+
+    const description =
+        document.getElementById("eventDescription").value.trim();
+
+    const image =
+        document.getElementById("eventImage").value.trim();
+
+    if (!name || !description) {
+        alert("Please enter the event name and description.");
+        return;
+    }
+
+    let events = [];
+
+    try {
+        events = JSON.parse(
+            localStorage.getItem("heritageEvents") || "[]"
+        );
+    } catch (error) {
+        events = [];
+    }
+
+    events.push({
+        id: Date.now(),
+        name,
+        place,
+        description,
+        image
+    });
+
+    localStorage.setItem(
+        "heritageEvents",
+        JSON.stringify(events)
+    );
+
+    document.getElementById("eventName").value = "";
+    document.getElementById("eventDescription").value = "";
+    document.getElementById("eventImage").value = "";
+
+    renderAdmin();
+
+    alert("Event added successfully!");
+
+    showPlace(place);
+}
+
+function renderAdmin() {
+
+    const container = document.getElementById("adminEvents");
+
+    if (!container) return;
+
+    let events = [];
+
+    try {
+        events = JSON.parse(
+            localStorage.getItem("heritageEvents") || "[]"
+        );
+    } catch (error) {
+        events = [];
+    }
+
+    if (events.length === 0) {
+        container.innerHTML = "<p>No additional events added.</p>";
+        return;
+    }
+
+    container.innerHTML = events.map(event => `
+        <div class="description">
+            <h3>${escapeHTML(event.name)}</h3>
+            <p>${escapeHTML(event.description)}</p>
+            <p>
+                Place:
+                ${escapeHTML(places[event.place]?.name || event.place)}
+            </p>
+
+            <button class="action"
+                onclick="deleteEvent(${Number(event.id)})">
+                Delete Event
+            </button>
+        </div>
+    `).join("");
+}
+
+function deleteEvent(id) {
+
+    let events = [];
+
+    try {
+        events = JSON.parse(
+            localStorage.getItem("heritageEvents") || "[]"
+        );
+    } catch (error) {
+        events = [];
+    }
+
+    events = events.filter(
+        event => Number(event.id) !== Number(id)
+    );
+
+    localStorage.setItem(
+        "heritageEvents",
+        JSON.stringify(events)
+    );
+
+    renderAdmin();
+}
 
 </script>
 
